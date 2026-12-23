@@ -1,0 +1,10 @@
+{
+  "appId": "com.internetacademy.app",
+  "appName": "أكاديمية الشبكات والإنترنت",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#071525",
+    "allowMixedContent": true
+  }
+}
