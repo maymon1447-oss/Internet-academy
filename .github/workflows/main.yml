@@ -17,7 +17,8 @@ jobs:
           java-version: '17'
       - run: |
           mkdir -p www
-          cp index.html www/index.html
+          cp *.html www/index.html 2>/dev/null || cp *الإنترنت* www/index.html
+
       - run: npm install --no-audit --no-fund
       - run: npx cap add android
       - run: npx cap sync android
